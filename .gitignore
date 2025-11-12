@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# Environment files
+.env
+venv/
+.env/
+
+# Model files
+models/
+out/
+
+# IDE / system files
+.vscode/
+.idea/
+*.log
+*.swp
+

@@ -1,0 +1,10 @@
+sounddevice==0.4.6
+vosk==0.3.44
+numpy==1.26.4
+scipy==1.11.4
+soundfile==0.12.1
+pyaudio==0.2.14
+requests==2.32.3
+python-dotenv==1.0.1
+TTS==0.22.0
+python-dateutil==2.9.0.post0
